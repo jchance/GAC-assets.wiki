@@ -11,6 +11,7 @@ The asset library is only useful if people can find and understand the files. Do
 | Grayscale Logos | `docs/logos/grayscale.md` | Download table for grayscale variants |
 | Logo Usage Guidelines | `docs/logos/usage-guidelines.md` | Approved configurations, colors, and usage standards |
 | Web Color Palette | `docs/colors.md` | Web colors and copyable swatches |
+| Letterhead | `docs/letterhead.md` | Letterhead downloads, printing tips, and layout specs |
 
 ## Add a page
 

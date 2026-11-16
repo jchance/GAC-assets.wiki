@@ -9,6 +9,7 @@
 - [Logos and File Formats](Logos-and-File-Formats)
 - [Logo Usage](Logo-Usage)
 - [Colors](Colors)
+- [Letterhead](Letterhead)
 - [Documentation Pages](Documentation-Pages)
 
 **Operations**

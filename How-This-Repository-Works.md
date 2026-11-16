@@ -7,8 +7,11 @@ This is a documentation site around a file library. It is not the main Griffin A
 ```text
 images/             Downloadable logos and other brand assets
   logos/            Color, grayscale, and source logo files
+  letterhead/       Letterhead PDFs and Word templates (built by script/build-letterhead)
 docs/               Catalog and usage-guidance pages
   logos/            Logo catalog and usage pages
+letterhead/         Letterhead print source (letterhead.html)
+script/             Build scripts, such as build-letterhead
 _layouts/           Just the Docs page templates
 _includes/          Theme customizations
 _sass/              Site styling

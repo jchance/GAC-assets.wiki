@@ -12,6 +12,7 @@ The repository is a small **Jekyll** documentation site hosted on GitHub Pages a
 - **New contributor?** Read [Getting Started](Getting-Started).
 - **Adding or replacing an asset?** Read [Adding Assets](Adding-Assets).
 - **Choosing a logo or format?** Read [Logos and File Formats](Logos-and-File-Formats) and [Logo Usage](Logo-Usage).
+- **Changing the letterhead?** Read [Letterhead](Letterhead).
 - **Updating the catalog?** Read [Documentation Pages](Documentation-Pages).
 - **Need to publish or diagnose a problem?** Read [Deployment and Troubleshooting](Deployment-and-Troubleshooting).
 
@@ -23,8 +24,9 @@ The repository is a small **Jekyll** documentation site hosted on GitHub Pages a
 4. [Logos and File Formats](Logos-and-File-Formats)
 5. [Logo Usage](Logo-Usage)
 6. [Colors](Colors)
-7. [Documentation Pages](Documentation-Pages)
-8. [Deployment and Troubleshooting](Deployment-and-Troubleshooting)
+7. [Letterhead](Letterhead)
+8. [Documentation Pages](Documentation-Pages)
+9. [Deployment and Troubleshooting](Deployment-and-Troubleshooting)
 
 ## Quick facts
 
