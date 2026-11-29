@@ -14,6 +14,7 @@ The repository is a small **Jekyll** documentation site hosted on GitHub Pages a
 - **Choosing a logo or format?** Read [Logos and File Formats](Logos-and-File-Formats) and [Logo Usage](Logo-Usage).
 - **Changing the letterhead?** Read [Letterhead](Letterhead).
 - **Making business cards?** Read [Business Cards](Business-Cards).
+- **Changing the artist agreement?** Read [Artist Agreement](Artist-Agreement).
 - **Updating the catalog?** Read [Documentation Pages](Documentation-Pages).
 - **Need to publish or diagnose a problem?** Read [Deployment and Troubleshooting](Deployment-and-Troubleshooting).
 
@@ -27,8 +28,9 @@ The repository is a small **Jekyll** documentation site hosted on GitHub Pages a
 6. [Colors](Colors)
 7. [Letterhead](Letterhead)
 8. [Business Cards](Business-Cards)
-9. [Documentation Pages](Documentation-Pages)
-10. [Deployment and Troubleshooting](Deployment-and-Troubleshooting)
+9. [Artist Agreement](Artist-Agreement)
+10. [Documentation Pages](Documentation-Pages)
+11. [Deployment and Troubleshooting](Deployment-and-Troubleshooting)
 
 ## Quick facts
 

@@ -11,6 +11,7 @@
 - [Colors](Colors)
 - [Letterhead](Letterhead)
 - [Business Cards](Business-Cards)
+- [Artist Agreement](Artist-Agreement)
 - [Documentation Pages](Documentation-Pages)
 
 **Operations**
