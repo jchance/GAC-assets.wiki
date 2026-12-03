@@ -15,6 +15,7 @@ The repository is a small **Jekyll** documentation site hosted on GitHub Pages a
 - **Changing the letterhead?** Read [Letterhead](Letterhead).
 - **Making business cards?** Read [Business Cards](Business-Cards).
 - **Changing the artist agreement?** Read [Artist Agreement](Artist-Agreement).
+- **Changing the artwork tags?** Read [Artwork Tags](Artwork-Tags).
 - **Updating the catalog?** Read [Documentation Pages](Documentation-Pages).
 - **Need to publish or diagnose a problem?** Read [Deployment and Troubleshooting](Deployment-and-Troubleshooting).
 
@@ -29,8 +30,9 @@ The repository is a small **Jekyll** documentation site hosted on GitHub Pages a
 7. [Letterhead](Letterhead)
 8. [Business Cards](Business-Cards)
 9. [Artist Agreement](Artist-Agreement)
-10. [Documentation Pages](Documentation-Pages)
-11. [Deployment and Troubleshooting](Deployment-and-Troubleshooting)
+10. [Artwork Tags](Artwork-Tags)
+11. [Documentation Pages](Documentation-Pages)
+12. [Deployment and Troubleshooting](Deployment-and-Troubleshooting)
 
 ## Quick facts
 

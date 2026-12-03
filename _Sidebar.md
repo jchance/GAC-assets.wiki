@@ -12,6 +12,7 @@
 - [Letterhead](Letterhead)
 - [Business Cards](Business-Cards)
 - [Artist Agreement](Artist-Agreement)
+- [Artwork Tags](Artwork-Tags)
 - [Documentation Pages](Documentation-Pages)
 
 **Operations**
